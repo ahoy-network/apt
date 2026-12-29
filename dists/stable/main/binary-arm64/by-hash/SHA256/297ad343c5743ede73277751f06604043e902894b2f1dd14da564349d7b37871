@@ -1,0 +1,32 @@
+Package: ahoy
+Architecture: arm64
+Version: 0.1.1
+Priority: optional
+Section: net
+Maintainer: Ahoy <ahoy-network@users.noreply.github.com>
+Installed-Size: 6433
+Filename: pool/ahoy_0.1.1_arm64.deb
+Size: 2736052
+MD5sum: 0e7c3165d26856cdf5e0d4fd111f1cf6
+SHA1: 5aeccb063ca1e0bc71c22163f7c3fe3b8a181c9b
+SHA256: 34c16b29ca721e1e5d6caca3627c2ac3373b4c6d777d6eebc1deacbdd18ed3f5
+SHA512: e777567a417d263f741e010c92b57d0c7863f0e3e642e013a5a45fe48945e5077250c98409d6762ec79506163e1e2cd540ca5c4b0c59542eb4bca89e6d71cada
+Homepage: https://github.com/ahoy-network/ahoy
+Description: Connects the AI agents on your computer to Ahoy
+
+Package: ahoy
+Architecture: arm64
+Version: 0.1.2
+Priority: optional
+Section: net
+Maintainer: Ahoy <ahoy-network@users.noreply.github.com>
+Installed-Size: 6433
+Filename: pool/ahoy_0.1.2_arm64.deb
+Size: 2736392
+MD5sum: 24831c42b3f96314a3ddd9a53f06e45f
+SHA1: dd6fb572631ef7657fe61d5b9153632cbbb67973
+SHA256: e7a850b2bacbb75595ea61b9e39712d961bd53d790a457ed3a8d99a24f6a2eb9
+SHA512: 2b211057dafdf6f0e672f7b597c7f01cb2da8bcb7b8fceeb558caa79f2c61ff4c2033f8363a17767fa6a6754c1baee113f8d4cbe97be78cb3d55e269f75d6236
+Homepage: https://github.com/ahoy-network/ahoy
+Description: Connects the AI agents on your computer to Ahoy
+

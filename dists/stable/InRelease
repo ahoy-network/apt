@@ -5,19 +5,19 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 29 Dec 2026 03:29:13 +0000
+Date: Tue, 29 Dec 2026 03:46:41 +0000
 Label: Ahoy
 Origin: Ahoy
 Suite: stable
 SHA256:
- 6adc7ae26d01fd58cae87df0fcff7c8124d8252ad6aa7ca1d34bc570a18965a8              616 main/binary-amd64/Packages
- f9b6d0dfea7f9dcbb7b7001eff41677d00755c5ebddf414e3eb849c81a23e164              444 main/binary-amd64/Packages.gz
- c4b5e4a0da752c178cd99ae02222fab02d183850f79416e6e434d1c0662dfcc8              616 main/binary-arm64/Packages
- c29ede3cf8caa440f3c7e0da33575d7ff8be858cc8848e0aaae39ae6b3076ca4              441 main/binary-arm64/Packages.gz
+ bf33db020f0b7156ac949cfb9ce11dbb5aea0ca0a6bc0fcde3da057bb0f04b3c             1232 main/binary-amd64/Packages
+ 6a48eb55a8e7e67e71e9b1cb74bf819fb939ddc44bee48ce124d43035b881eb9              633 main/binary-amd64/Packages.gz
+ 297ad343c5743ede73277751f06604043e902894b2f1dd14da564349d7b37871             1232 main/binary-arm64/Packages
+ ee22ca879b1e61ae7f737983a53e099828d541e9e858311df1467bbaa53ed4a2              633 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQRDUBzlrhhsXwDehm+O7nEvXhtxAUCazMpCQAKCRC+O7nEvXht
-xL6vAP9w7QOqhRQWn5MSE5oOHGVP6kosqANtr2WYaA8B4gyZvQEA9YU3OqB1mrUj
-zkP9iBryXqU+Z54Nu4hMya4/AIxokg4=
-=zmdB
+iHUEARYKAB0WIQQRDUBzlrhhsXwDehm+O7nEvXhtxAUCazMtIQAKCRC+O7nEvXht
+xICtAQC+dpMBuKquOCS/tVjx/jzkUvGoIlJpp6GbFVX9bolmRAD+KO829ygjmSMc
+oQQ/y9wiVQEVFrTsGkqPRHslaGtsRgw=
+=h0/p
 -----END PGP SIGNATURE-----
