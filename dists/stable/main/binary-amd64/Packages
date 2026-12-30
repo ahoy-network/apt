@@ -78,3 +78,19 @@ SHA512: 3e83e1783992d7d9a80aeed8070602fab049a2b6354850e4558e3fd8e8f1ab824cecf5ea
 Homepage: https://github.com/ahoy-network/ahoy
 Description: Connects the AI agents on your computer to Ahoy
 
+Package: ahoy
+Architecture: amd64
+Version: 0.3.1
+Priority: optional
+Section: net
+Maintainer: Ahoy <ahoy-network@users.noreply.github.com>
+Installed-Size: 7905
+Filename: pool/ahoy_0.3.1_amd64.deb
+Size: 3418514
+MD5sum: 5287ead0d042448d987297c0d3502ab8
+SHA1: 9819f414a08cc00cffd2dc3f38fecfd399a96dd5
+SHA256: 696d30dca483c2e21cec9824f785918bd4598fa3cfcb606910502cf14805ee29
+SHA512: b638d085e4435599fc57f064f38ce58026f052959da0571131dc76ef2485e24515abb82cc45fe5aa02fb13175b73d9c8506ed0ea187b85b8d60fb2a802a9b928
+Homepage: https://github.com/ahoy-network/ahoy
+Description: Connects the AI agents on your computer to Ahoy
+
