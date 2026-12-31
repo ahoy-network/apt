@@ -2,12 +2,12 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 31 Dec 2026 05:49:53 +0000
+Date: Thu, 31 Dec 2026 21:26:18 +0000
 Label: Ahoy
 Origin: Ahoy
 Suite: stable
 SHA256:
- c5919c8c858c9ec598c03001e390c05e80e664f594cb82b4df0959cd9c99c1d2             4928 main/binary-amd64/Packages
- 6381cd1c99e8cf4feac29e7e383105ebd5570b8b9fe1c1eb6d823c942e447ea3             1744 main/binary-amd64/Packages.gz
- 0c07208079a1618c17052421bb1dbfbb904788db05ce1efc7043512ce46306d4             4928 main/binary-arm64/Packages
- d95ad2c9881130a742f2c06cc157a91f060ef905e58daf4a5ea331fd2d84ab22             1737 main/binary-arm64/Packages.gz
+ cc2855d2e6720903d4ef4887b282c291a6c113a977304a1394e9a1eacf832f8f             5544 main/binary-amd64/Packages
+ 52780bbac9599d0fff64131124a59a7e5b066420fc11f2750ec2f044c10e76c7             1930 main/binary-amd64/Packages.gz
+ 564c6fc37b792da5783076cbf06f26df3c5ea3f8072bc815bae62daceb3c8750             5544 main/binary-arm64/Packages
+ 0dda6349df83149ed48993afd925a73bd5aa7152e91a91e5f58bb13d60598ab2             1919 main/binary-arm64/Packages.gz
